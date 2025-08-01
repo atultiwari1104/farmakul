@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farmakul - Home</title>
+  <link rel="stylesheet" href="home.css" />
+  <style>/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f7fff7;
+  color: #333;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+  height: 90vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  color: white;
+  padding: 2rem;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn, .btn-secondary {
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn {
+  background-color: #ffcc00;
+  color: #333;
+}
+
+.btn:hover {
+  background-color: #e6b800;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Highlights Section */
+.highlights {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: white;
+}
+
+.highlights h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #2e7d32;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.feature {
+  max-width: 280px;
+  text-align: center;
+}
+
+.feature img {
+  width: 80px;
+  margin-bottom: 1rem;
+}
+
+.feature h3 {
+  font-size: 1.2rem;
+  color: #388e3c;
+  margin-bottom: 0.5rem;
+}
+
+.feature p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #388e3c;
+  color: white;
+}
+</style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Farmakul</h1>
+      <p>Empowering farmers with technology to grow better, earn more, and farm smarter.</p>
+      <div class="buttons">
+        <a href="/register" class="btn">Register as Kisaan</a>
+        <a href="/login" class="btn-secondary">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Highlights Section -->
+  <section class="highlights">
+    <h2>Why Use Farmakul?</h2>
+    <div class="features">
+      <div class="feature">
+        <img src="https://img.icons8.com/doodle/96/000000/plant-under-rain.png" alt="Smart Crops" />
+        <h3>Smart Crop Suggestions</h3>
+        <p>Know which crops are best for your soil, region, and season.</p>
+      </div>
+      <div class="feature">
+        <img src="https://img.icons8.com/doodle/96/000000/money-bag.png" alt="Profit Tools" />
+        <h3>Profit & Loss Calculator</h3>
+        <p>Track income, input cost, and discover how to improve profitability.</p>
+      </div>
+      <div class="feature">
+        <img src="https://img.icons8.com/doodle/96/000000/language.png" alt="Languages" />
+        <h3>Multi-Language Support</h3>
+        <p>Available in local languages for easy access and understanding.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Farmakul | Made for Farmers, by Technology</p>
+  </footer>
+</body>
+</html>

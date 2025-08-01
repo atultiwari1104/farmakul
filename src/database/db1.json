@@ -1,0 +1,32 @@
+{
+  "kisaans": [
+    {
+      "name": "atul",
+      "id": "1"
+    },
+    {
+      "id": "c790",
+      "name": "Atul Tiwari",
+      "email": "atultiwari23519@gmail.com",
+      "address": "Bhopal",
+      "phone": "08269253010",
+      "password": "1234"
+    },
+    {
+      "id": "1095",
+      "name": "Atul Tiwari",
+      "email": "atultiwari2519@gmail.com",
+      "address": "Bhopal",
+      "phone": "0826253010",
+      "password": "1234"
+    },
+    {
+      "id": "34b6",
+      "name": "Atul Tiwari",
+      "email": "atultari2519@gmail.com",
+      "address": "Bhopal",
+      "phone": "089253010",
+      "password": "1234"
+    }
+  ]
+}
